@@ -12,10 +12,12 @@ Contains:
 - A placeholder Game class ready for future features
 
 Testing Performed:
-- Window opens
-- Background Fills Correctly
-- Window can be closed without crashing
-- Verified to be running at 60 FPS
+- Window opens and closes without crashing. Tested by simply running the code and closing the window
+![Window open close](https://github.com/user-attachments/assets/a4c73803-7710-44be-b76d-6b4d60f1ecae)
+
+- Verified to be running at 60 FPS. This was done by adding in a line of code reading: print(clock.get_fps())
+<img width="1432" height="943" alt="FPS" src="https://github.com/user-attachments/assets/698a70ff-6c18-4239-bdb5-35bfc09faacd" />
+
 
 
 # **Holly Dickinson:**
