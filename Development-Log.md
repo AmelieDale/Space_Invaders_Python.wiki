@@ -45,8 +45,11 @@ What Went Wrong and How I fixed it:
 Error 1: Grid Loop Crash (IndexError)
 
 * One of my first issues I encountered with my obstacle was that the game would crash consistantly due to the way I looped through my grid, using my original code below
+
 <img width="891" height="307" alt="image" src="https://github.com/user-attachments/assets/e571c830-884f-421e-b9bf-52a4d8bb5eb2" />
+
 * Whilst this sporadically worked, it failed any time the grid was empty or incomplete, casuing an IndexError, Meaning the obstacle wouldnt generate.
+
 <img width="212" height="105" alt="image" src="https://github.com/user-attachments/assets/ad116d1d-119a-402d-bc5c-c3b8c5ec57fe" />
 
 * To fix this , I rewrote the loop using enumerate(), which processed each row and column. After implementing this change, the obstacle syste, worked correctly and the game stopped crashing.
@@ -56,16 +59,20 @@ Error 1: Grid Loop Crash (IndexError)
 Error 2: Block Not Rendering (Image/Rect Not Defined)
 
 * Another issue appeared when the obstacles block failed to appear on screen. This happened because the original block wasn't properly classed and didn't refine an image or a rect. Without a surface and a rect position, Pygame had nothing to draw, therefore no block appeared.
+
 <img width="639" height="183" alt="image" src="https://github.com/user-attachments/assets/fb74d5e7-e203-45f0-a08d-2d1d216a6470" />
 
 *To fix this, I created a proper Surface for the block and added a rect using get_rect(topleft=(x, y)). Once these were properly defined, the blocks became visible and the obstacle system worked as intended.
+
 <img width="305" height="72" alt="image" src="https://github.com/user-attachments/assets/bfc69f00-2a10-47fd-a901-3ed91e298564" />
 
 
 Trial and Error: 
 * After fixing the core issues, I began experimenting with the numbers controlling the block size and spacing, which were originally hard-coded as * 3. I tested multiple values to see which produced the best visual result. Increasing the number made the blocks larger and easier to see, while decreasing it made them too small to notice during gameplay. Through this testing, I found a size that matched the classic Space Invaders look while fitting the proportions of my game window.
 * This experiment led me to replace many number with a CELL_SIZE constant, making the obstacle system cleaner, more scalable, and much easier to tweak in the future. When we later merged all of our individual components together as a group, this improvement made integration much smoother, as having consistent sizing and cleaner code meant my obstacle system worked seamlessly alongside everyone else’s work.
+
 <img width="158" height="47" alt="image" src="https://github.com/user-attachments/assets/4cfc3374-38e8-4af7-9063-37b75e1078b2" />
+
 <img width="220" height="100" alt="image" src="https://github.com/user-attachments/assets/8a19d47c-ff4a-4423-a6bf-70aaeaf35030" />
 
 
