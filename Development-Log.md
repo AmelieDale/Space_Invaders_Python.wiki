@@ -63,5 +63,6 @@ Error 2: Block Not Rendering (Image/Rect Not Defined)
 Trial and Error: 
 * After fixing the core issues, I began experimenting with the numbers controlling the block size and spacing, which were originally hard-coded as * 3. I tested multiple values to see which produced the best visual result. Increasing the number made the blocks larger and easier to see, while decreasing it made them too small to notice during gameplay. Through this testing, I found a size that matched the classic Space Invaders look while fitting the proportions of my game window.
 * This experiment led me to replace many number with a CELL_SIZE constant, making the obstacle system cleaner, more scalable, and much easier to tweak in the future. When we later merged all of our individual components together as a group, this improvement made integration much smoother, as having consistent sizing and cleaner code meant my obstacle system worked seamlessly alongside everyone else’s work.
+<img width="636" height="304" alt="image" src="https://github.com/user-attachments/assets/f3f946fa-aa0e-4ca2-9d0d-f74e44aa3f2f" />
 
 # **Alex Pearson:**
