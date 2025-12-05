@@ -47,9 +47,10 @@ Error 1: Grid Loop Crash (IndexError)
 * One of my first issues I encountered with my obstacle was that the game would crash consistantly due to the way I looped through my grid, using my original code below
 <img width="891" height="307" alt="image" src="https://github.com/user-attachments/assets/e571c830-884f-421e-b9bf-52a4d8bb5eb2" />
 * Whilst this sporadically worked, it failed any time the grid was empty or incomplete, casuing an IndexError, Meaning the obstacle wouldnt generate.
+<img width="212" height="105" alt="image" src="https://github.com/user-attachments/assets/ad116d1d-119a-402d-bc5c-c3b8c5ec57fe" />
 
 * To fix this , I rewrote the loop using enumerate(), which processed each row and column. After implementing this change, the obstacle syste, worked correctly and the game stopped crashing.
-<img width="891" height="412" alt="image" src="https://github.com/user-attachments/assets/25ef7d7c-9cda-4d69-ab74-d09ed4dee4a7" />
+
 
 
 Error 2: Block Not Rendering (Image/Rect Not Defined)
@@ -58,11 +59,26 @@ Error 2: Block Not Rendering (Image/Rect Not Defined)
 <img width="639" height="183" alt="image" src="https://github.com/user-attachments/assets/fb74d5e7-e203-45f0-a08d-2d1d216a6470" />
 
 *To fix this, I created a proper Surface for the block and added a rect using get_rect(topleft=(x, y)). Once these were properly defined, the blocks became visible and the obstacle system worked as intended.
-<img width="795" height="225" alt="image" src="https://github.com/user-attachments/assets/75b269b1-e61e-4f43-8cc2-8f98c0e60e6a" />
+<img width="305" height="72" alt="image" src="https://github.com/user-attachments/assets/bfc69f00-2a10-47fd-a901-3ed91e298564" />
+
 
 Trial and Error: 
 * After fixing the core issues, I began experimenting with the numbers controlling the block size and spacing, which were originally hard-coded as * 3. I tested multiple values to see which produced the best visual result. Increasing the number made the blocks larger and easier to see, while decreasing it made them too small to notice during gameplay. Through this testing, I found a size that matched the classic Space Invaders look while fitting the proportions of my game window.
 * This experiment led me to replace many number with a CELL_SIZE constant, making the obstacle system cleaner, more scalable, and much easier to tweak in the future. When we later merged all of our individual components together as a group, this improvement made integration much smoother, as having consistent sizing and cleaner code meant my obstacle system worked seamlessly alongside everyone else’s work.
-<img width="636" height="304" alt="image" src="https://github.com/user-attachments/assets/f3f946fa-aa0e-4ca2-9d0d-f74e44aa3f2f" />
+<img width="158" height="47" alt="image" src="https://github.com/user-attachments/assets/4cfc3374-38e8-4af7-9063-37b75e1078b2" />
+<img width="220" height="100" alt="image" src="https://github.com/user-attachments/assets/8a19d47c-ff4a-4423-a6bf-70aaeaf35030" />
+
+
+How I Used the References:
+
+When creating my obstacle system, I followed examples from online tutorials that demonstrated how Space Invaders obstacles are typically built using grids of blocks.
+
+Reference 1-> Code, C. (2025). Space Invaders Python Code Github - Search Videos. [online] Youtube.com. Available at: https://www.bing.com/videos/search?q=space+invaders+python+code+github&&view=detail&mid=5F769E8800F87FCE775F5F769E8800F87FCE775F&FORM=VAMGZC [Accessed 2 Jul. 2021].
+
+Reference 2-> Maranan, M. (2023). How to Create a Space Invaders Game in Python - the Python Code. [online] Thepythoncode.com. Available at: https://thepythoncode.com/article/make-a-space-invader-game-in-python [Accessed 5 Dec. 2025].
+
+Reference 3-> Shinners, P. (n.d.). Pygame Tutorials - Import and Initialize — Pygame v2.0.0.dev25 Documentation. [online] www.pygame.org. Available at: https://www.pygame.org/docs/tut/ImportInit.html [Accessed 5 Dec. 2025].
+
+
 
 # **Alex Pearson:**
